@@ -246,8 +246,8 @@ Through this project, I gained practical experience in:
 
 **Kusuma Kumari Bodduluri**
 
-- GitHub: [Your GitHub Profile](https://github.com/kusuma990)
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/kusuma-kumari-bodduluri/)
+- GitHub: [My GitHub Profile](https://github.com/kusuma990)
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/kusuma-kumari-bodduluri/)
 
 ---
 
