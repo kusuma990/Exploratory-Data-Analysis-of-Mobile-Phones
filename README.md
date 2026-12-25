@@ -197,7 +197,7 @@ git clone https://github.com/kusuma990/Exploratory-Data-Analysis-of-Mobile-Phone
 ### Step 2: Navigate to the Project Directory
 
 ```bash
-cd Mobile-Phones-Data-Collection-and-EDA
+cd EDA_Project.zip
 ```
 
 ### Step 3: Install Required Libraries
